@@ -10,7 +10,7 @@
 
 - Is everything installed?
 - After trying to start, were any logs generated in the logs folder?  
-  If so, please report them to Founntain via [issues](https://github.com/Founntain/osuplayer-issues/issues/new/choose) or the [discord](https://discord.com/invite/RJQSc5B)
+  If so, please report them to Founntain via [issues](https://github.com/Founntain/osuplayer-issues/issues/new/choose) or the [Discord](https://discord.com/invite/RJQSc5B)
 
 ### Why does my import not work?
 
@@ -21,4 +21,11 @@ Now osu! should process all beatmaps again. When osu! is done, close osu! and st
 
 ### Why is my profile not loaded?
 
-Check if there is a `user.json` in the `%appdata%/founntain/osu!player plus` folder
+Check if there is a `user.json` in the `%appdata%/founntain/osu!player plus` folder. If there is `user.json` please open and check if there is data inside. Like your ID. If this is the case the profile should be loaded, however if you still think your profile is not loaded you can manually load it.
+
+Right click the logo on the top left and select Load Profile from ID. A window should open. Enter your ID in there and hit enter, when everything went good you should get a message that a profile with your name hopefully got loaded.  
+![](https://x.founntain.de/RhpPvZWR.png)
+
+If you dont have your ID, please contact Founntain. Via [discord](https://discord.com/invite/RJQSc5B), Discord DM *(Founntain#7777)* or via mail osuplayer@founntain.de. So we can resolve the issue with your profile together.
+
+**Never and with never we mean never post your ID to everyone, because people could load your profile with the ID**
