@@ -1,4 +1,4 @@
-# OsuPlayer Wiki
+# osu!player plus wiki
 
 
 * FAQ
