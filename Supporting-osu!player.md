@@ -5,7 +5,7 @@ If you want to support us you can do that by donating via PayPal, if you want so
 If you are so kind and want to donate you can do so via PayPal. In return you will get some goodies in the osu!player plus
 
 ## Goodies
-🔸 You get a shiny badge on your profilem, that shows that you support the player  
+🔸 You get a shiny badge on your profile, that shows that you support the player  
 🔸 Access to the donator settings where you can adjust the following: *custom rolename, custom rolecolor and a custom background image for your web profile*  
 🔸 A special place in my ❤  
 🔸 Expect more to come in the future, you can even request donator features
