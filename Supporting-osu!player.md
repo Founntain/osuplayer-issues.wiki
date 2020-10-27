@@ -1,4 +1,3 @@
-# Supporting osu!player
 Great to see you here. You probably want to know how you can support me with the development.  
 If you want to support us you can do that by donating via PayPal, if you want so please follow the instruction below.
 
