@@ -12,6 +12,9 @@ If you are so kind and want to donate you can do so via PayPal. In return you wi
 🔸 Expect more to come in the future, you can even request donator features
 
 ## You still want to support? Then lets go ❤
+⚠ Please keep in mind that you need to donate at **least 3€** to get the donator goodies! If you donate less we are still thankful and your donation is still recorded and appreaciated.  
+So if you consider donating more this will get added to your donation counter. As example if you donate **1€** and then **2€** you will have **3€** in total, then you will get access to the donator goodies **ASAP**
+
 ⭐ First you need to get your osu!player profile name ready  
 ⭐ Then head to my [PayPal.me](https://paypal.me/founntain) and enter the amount you want to donate in **EUR (€)**. (Donations for the player are handled in EUR (€))  
 ⭐ Please **include** your ***osu!player plus profilename*** as a message in the payment. Otherwise I can't give you the donator role and features. *If you forgot it you can write me an e-mail which you find on the bottom of this page and we can resolve that. (Please include your transactionnumber ready)*  
@@ -19,7 +22,7 @@ If you are so kind and want to donate you can do so via PayPal. In return you wi
 ⭐ When you got your donator role, badge and features your profile card should look like this:
 
 ![](https://x.founntain.de/qTgONkNX.png)  
-*If you can see the heart icon you got your donator stuff. You can click the heart to open donator settings. (You can also access them via the edit profile page)*
+*If you can see the heart icon you got your donator stuff. You can click the heart to open donator settings (You can also access them via the edit profile page).*  
 *If you are on the discord-server aswell, you can ping me there to give you the donator role (If you not have it already)*
 
 ## Contact
