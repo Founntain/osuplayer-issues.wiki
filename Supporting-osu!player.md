@@ -16,7 +16,8 @@ So if you consider donating more this will get added to your donation counter. A
 
 ⭐ First you need to get your osu!player profile name ready  
 ⭐ Then head to my [PayPal.me](https://paypal.me/founntain) and enter the amount you want to donate in **EUR (€)**. (Donations for the player are handled in EUR (€))  
-⭐ Please **include** your ***osu!player plus profilename*** as a message in the payment. Otherwise I can't give you the donator role and features. ***If you forgot it you can write me an e-mail which you find on the bottom of this page and we can resolve that. (Please include your transactionnumber ready)***  
+⭐ Please **include** your ***osu!player plus profilename*** as a message in the payment something like this: **osu!player donation - your username**.  
+Otherwise I can't give you the donator role and features. ***If you forgot it you can write me an e-mail which you find on the bottom of this page and we can resolve that. (Please include your transactionnumber)***  
 ⭐ If you did not got your role, badge or features in 24 hours (They are set manually by me). Please hit me somewhere up on discord or via mail, if so keep your transactionnumber ready, so I can confirm that is you. You can find the contact information below  
 ⭐ Once you got your donator role, badge and features you keep them **forever**  
 ⭐ When you got your donator role, badge and features your profile card should look like this:
