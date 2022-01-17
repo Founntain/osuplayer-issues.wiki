@@ -29,4 +29,4 @@ Otherwise I can't give you the donator role and features. ***If you forgot it yo
 ## Contact
 🗯 Discord: *Founntain#7777*  
 👾 [Discord-Server](https://discord.gg/RJQSc5B)  
-✉ osuplayer@founntain.de
+✉ 7@founntain.de
